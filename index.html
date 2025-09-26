@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-inverse img="Nature.jpg>
+      <div class="container-fluid">
+        <div class="navbar-header">
+          <button
+            class="navbar-toggle"
+            type="button"
+            data-toggle="collspan"
+            data-target=""
+          >
+            <span class="icon-bar"></span>
+            <span class="icon-bar"></span>
+            <span class="icon-bar"></span>
+          </button>
+          <a class="navbar-brand ml-3" href="#">
+            <span style="color: cadetblue"><b>Deepak Gupta</b></span>
+          </a>
+        </div>
+        <div class="collapse navbar-collpase" id="mynavbar">
+          <span class="navbar-toggler-icon"></span>
+          <ul class="nav navbar-nav">
+            <li class="active">
+              <a href="#" class="nav-link">Home</a>
+            </li>
+            <li class="active">
+              <a href="#" class="nav-link">About Us</a>
+            </li>
+            <li class="active">
+              <a href="#" class="nav-link">Product</a>
+            </li>
+            <li class="active">
+              <a href="#" class="nav-link">Training</a>
+            </li>
+            <li class="active">
+              <a href="#" class="nav-link">Contact Us</a>
+            </li>
+          </ul>
+          <ul class="nav navbar-nav navbar-light">
+            <li>
+              <a href="#"
+                ><span class="glyphicon glyphican-user"> </span>Sign Up</a
+              >
+            </li>
+            <li>
+              <a href="#"
+                ><span class="glyphicon glyphican-log-in"> </span>Log in</a
+              >
+            </li>
+          </ul>
+          <form action="navbar-form navbar-right" action="#" method="post" id="myform">
+            <div class="input-group">
+              <input type="search" class="form-control" placeholder="Search" />
+              <div class="input-group-btn">
+                <button class="btn-btn-default" type="search">
+                  <i class="glyphicon glyphicon-search"> </i>
+                </button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </nav>
+    <div class="container">
+      <h1 class="text-success text-center">Contact Us</h1>
+      <br />
+      <div class="col-lg-8 m-auto">
+        <form action="" class="bg-light" id="myform" method="post">
+          <div class="form-group">
+            <label for="name">Name:</label>
+            <input
+              type="text"
+              name="name"
+              value=""
+              class="form-control"
+              placeholder="Full Name"
+            />
+            <span id="username" class="text-danger font-weight-bold"></span>
+          </div>
+          <div class="form-group">
+            <label for="name">UserId</label>
+            <input
+              type="text"
+              name="name"
+              value=""
+              class="form-control"
+              placeholder="UserId"
+            />
+            <span id="username" class="text-danger font-weight-bold"></span>
+          </div>
+          <div class="form-group">
+            <label for="name">Email:</label>
+            <input
+              type="email"
+              name="email"
+              value=""
+              class="form-control"
+              placeholder="Email@123"
+            />
+            <span id="username" class="text-danger font-weight-bold"></span>
+          </div>
+        </form>
+      </div>
+      <button type="submit" value="submit" class="btn
+      btn-success">Submit</button>
+    </div>
+
+    <script type="text/javascript">
+        $(document).ready(function(){
+            $('#myform').bootstrapValidator({
+                feedbackIcons:{
+                    valid:'glyphicon glyphicon-ok',
+                    invalid:'glyphicon glyphicon-remove',
+                    validating:'gylphicon glyphicon-refresh'
+                },
+                fields:{
+                    name:{
+                        validators:{
+                            stringLength:{
+                                min:2,
+                            },
+                            notEmpty:{
+                                message:'Please Enter Your Name'
+                            }
+                        }
+                    },
+                    email:{
+                        validators:{
+                            notEmpty:{
+                                message:'Please Enter Your Email'
+                            },
+                            emailAddresss:{
+                                message:'Please Enter Valid Email Id'
+                            }
+                        }
+                    },
+                }
+            })
+        });
+    </script>
+  </body>
+</html>
